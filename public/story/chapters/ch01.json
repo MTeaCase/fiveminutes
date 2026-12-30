@@ -1,0 +1,779 @@
+{
+  "id": "ch01",
+  "title": "第一幕：五米之外的广播事故",
+  "nextChapter": "ch02",
+  "nodes": [
+    {
+      "id": "c1_001",
+      "type": "scene",
+      "bg": "bg_classroom_day",
+      "bgm": "bgm_daily",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c1_002",
+      "type": "narration",
+      "text": "夏夜流星雨过后的第一个周一清晨，七月的阳光透过教室窗帘洒在课桌上，吊扇慢悠悠地转着。昨晚在阳台熬夜看流星雨，现在我正困得眼皮打架。"
+    },
+    {
+      "id": "c1_003",
+      "type": "narration",
+      "text": "就在我趴在桌上快要睡着时，一本厚重的数学笔记本“啪”地一声拍在了我手边。"
+    },
+    {
+      "id": "c1_004",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "你的数学笔记。昨晚又落在我家客厅茶几上了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "清脆克制，语调平稳，带着一点高冷优等生的淡淡嫌弃"
+    },
+    {
+      "id": "c1_005",
+      "type": "narration",
+      "text": "站在课桌旁的少女身高不过一米四八，柔顺的银白色长发在晨光里泛着微光，侧边精致的编发上别着一枚深蓝星月发夹。她就是住在我家对门、跳级同班的青梅竹马“假妹妹”——沈知意。"
+    },
+    {
+      "id": "c1_006",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "谢了知意，我还以为忘在书包夹层里了呢。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_007",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "下次再乱丢东西，我就拿它垫我家歪掉的餐桌脚。反正里面写得也跟鬼画符差不多。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "嘴角微扬的小得意，语气毒舌傲娇，带一点轻哼"
+    },
+    {
+      "id": "c1_008",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "喂，好歹是我辛辛苦苦记的重点。不过话说回来，昨晚你不是也陪我看了半宿流星雨？怎么今天看着精神这么好？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_009",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "别把我跟你这种作息紊乱的笨蛋相提并论。我十二点前就准时休息了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "一本正经地故作镇定，语调清冷利落，毫无破绽的优等生口吻"
+    },
+    {
+      "id": "c1_010",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "还有，第一节数学课老师肯定会抽查昨晚的附加题。你最好在预备铃响前把第二问看懂，别指望我再借你草稿纸。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "公事公办的淡淡提醒，略带一丝小大人式的说教感"
+    },
+    {
+      "id": "c1_011",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "好好好，遵命，沈大小姐。那等会儿午休我请你吃草莓大福当跑腿费？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_012",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……才不需要你讨好。我又不是小孩子了，谁稀罕那种甜腻腻的东西。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "先短暂停顿半秒，随即别扭嘴硬，尾音微微放轻带一点害羞"
+    },
+    {
+      "id": "c1_013",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "总之别在课堂上打瞌睡丢我的脸。我回座位了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "迅速收敛情绪，恢复清冷淡漠的语调转身离开"
+    },
+    {
+      "id": "c1_014",
+      "type": "narration",
+      "text": "说完，她踩着轻巧的步子走回窗边第一排的座位，端正坐好翻开课本。路过的同学向她打招呼时，她也只是礼貌地微微颔首，瞬间切换回全校公认的“高岭小才女”模式。"
+    },
+    {
+      "id": "c1_015",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "早安，早读资料已经发在讲台上了，自取就好。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "礼貌疏离的淡淡微笑，声音清澈柔和却自带距离感"
+    },
+    {
+      "id": "c1_016",
+      "type": "narration",
+      "text": "真是拿这丫头没办法。我打了个哈欠，拿起空水杯，准备趁课间去教室后门外的饮水机接点冷水提提神。"
+    },
+    {
+      "id": "c1_017",
+      "type": "narration",
+      "text": "我沿着过道一路往教室后排走去。教室不算小，从前排靠窗到后门走廊，直线距离刚好超过五米。",
+      "sprite": null
+    },
+    {
+      "id": "c1_018",
+      "type": "narration",
+      "text": "就在我的右脚迈过教室后门门槛的那一瞬间——"
+    },
+    {
+      "id": "c1_019",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "完了完了完了！昨晚躲在被窝里偷看少女漫画看到两点半，刚才早自习讲台那道附加题我完全没听进去啊！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.4,
+      "voiceStyle": "内心弹幕，语速飞快、抓狂炸毛，和刚才高冷形象形成强烈反差"
+    },
+    {
+      "id": "c1_020",
+      "type": "narration",
+      "text": "……什么声音？！我手一抖，差点把水杯扣在自己鞋面上。那个抓狂得像连珠炮一样的声音，分明就是沈知意！"
+    },
+    {
+      "id": "c1_021",
+      "type": "narration",
+      "text": "我猛地回头望向前排靠窗的座位。可那里的沈知意正脊背挺直、面无表情地盯着课本，嘴唇一动不动，连眼神都没往后排飘一下。"
+    },
+    {
+      "id": "c1_022",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "糟了糟了，等会儿老班要是点我上去板演怎么办？年级第一的招牌要当场砸掉了吗？快趁现在偷偷翻参考答案……",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.4,
+      "voiceStyle": "内心独白，慌慌张张地碎碎念，语调上扬带着急迫"
+    },
+    {
+      "id": "c1_023",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不对不对，参考答案刚才好像忘在家里书桌上了！呜哇，都怪那本漫画的男主角昨晚居然告白了，害我翻来覆去睡不着！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.6,
+      "voiceStyle": "内心独白，先哀嚎一声，说到漫画告白时语调羞赧发软"
+    },
+    {
+      "id": "c1_024",
+      "type": "narration",
+      "text": "教室里吵吵闹闹的，同学们的谈笑声和翻书声混作一团，可她的声音却像戴了降噪耳机一样，无比清晰地直接在我脑海里刷屏。"
+    },
+    {
+      "id": "c1_025",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "等等……刚才把笔记还给笨蛋老哥的时候，我头顶那撮睡翘起来的呆毛是不是没压下去啊？！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "内心独白，突然惊觉的倒吸一口气，语速加快充满惊恐"
+    },
+    {
+      "id": "c1_026",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "可恶！出门前明明拿梳子沾水按了三分钟！结果陆明轩那个大木头居然看都没看我一眼，只顾着打哈欠！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "内心吐槽，鼓着腮帮子般的气呼呼语气，咬牙切齿又带着委屈"
+    },
+    {
+      "id": "c1_027",
+      "type": "narration",
+      "text": "我下意识眯起眼睛朝前排望去。还别说，在她银白色长发头顶偏左的位置，果然有一小撮白毛倔强地翘成一个小问号，随着吊扇的风轻轻一颤一颤的。"
+    },
+    {
+      "id": "c1_028",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "还有刚才他说请我吃草莓大福……嘴上说不要，其实便利店今天有限定款的啊！笨蛋不会真以为我不吃就不买了吧？！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.2,
+      "voiceStyle": "内心懊恼，带着小女生馋甜食的别扭和轻微撒娇感"
+    },
+    {
+      "id": "c1_029",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "算了算了，大不了午休我自己偷偷去买！反正谁要被他当成小孩子哄啊……",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.2,
+      "voiceStyle": "内心强行挽尊，嘴硬赌气，尾音却轻轻弱下来"
+    },
+    {
+      "id": "c1_030",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不过昨晚在阳台看流星雨的时候，他把外套披在我肩上明明还挺帅的……哇啊啊沈知意你在想什么啊，快把脑子清空！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.5,
+      "voiceStyle": "前半句小声害羞心跳加速，后半句突然炸毛自我吐槽，情绪起伏大"
+    },
+    {
+      "id": "c1_031",
+      "type": "narration",
+      "text": "我整个人僵在饮水机旁，脑子里嗡嗡作响。难道昨晚的流星雨真的给我整出了什么离谱的超能力……比如读心术？"
+    },
+    {
+      "id": "c1_032",
+      "type": "narration",
+      "text": "为了确认自己不是熬夜熬出了幻听，我试着往教室里迈回了两步。距离从六米多缩短到大约四米半。",
+      "sprite": "zhiyi_neutral"
+    },
+    {
+      "id": "c1_033",
+      "type": "narration",
+      "text": "奇异的事情发生了——脑海里那股吵闹的弹幕广播，像被人一刀掐断了信号线，瞬间彻底静音。"
+    },
+    {
+      "id": "c1_034",
+      "type": "narration",
+      "text": "我屏住呼吸，又悄悄往后退了两大步，重新站回后门外。距离再次超过五米。"
+    },
+    {
+      "id": "c1_035",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……啊！这道附加题的第二问辅助线到底该连哪条啊！笨蛋老哥的笔记里好像写过类似例题，早知道刚才就不嘴硬说他写得像鬼画符了！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.5,
+      "voiceStyle": "内心崩溃哀嚎，语速急促，满满的悔不当初"
+    },
+    {
+      "id": "c1_036",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "怎么办，难道要我低声下气去借他的笔记吗？才不要！要是被他得意起来，尾巴都要翘到天上去了！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.5,
+      "voiceStyle": "内心倔强抗拒，傲娇嘴硬，语气又急又气"
+    },
+    {
+      "id": "c1_037",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "呜……他接个水怎么去了这么久，再不回来我真的要硬着头皮瞎写了……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.5,
+      "voiceStyle": "内心小声嘀咕，带一点委屈和偷偷期待的软糯语气"
+    },
+    {
+      "id": "c1_038",
+      "type": "narration",
+      "text": "千真万确。只要我和她之间的直线距离超过五米，我就能清清楚楚地听见她的真实心声；一旦走进五米以内，一切就又恢复正常。看着前排那个表面端坐如冰山、内心已经翻江倒海的小丫头，我忍不住弯起了嘴角。"
+    },
+    {
+      "id": "c1_choice_1",
+      "type": "choice",
+      "prompt": "趁着上课铃还没响，我端着水杯做出了决定——",
+      "options": [
+        {
+          "text": "走近帮她压平翘起的白毛，并顺手把数学笔记借给她",
+          "effects": { "affection": 2 },
+          "goto": "c1_a_01"
+        },
+        {
+          "text": "故意退到六米外，假装看窗外大声调侃有人昨晚两点还在看漫画",
+          "effects": { "tease": 2 },
+          "goto": "c1_b_01"
+        }
+      ]
+    },
+    {
+      "id": "c1_a_01",
+      "type": "narration",
+      "text": "还是别太欺负她了。我端着接好的温水走回前排，随着距离缩进五米内，脑海里吵闹的声音也随之归于安静。"
+    },
+    {
+      "id": "c1_a_02",
+      "type": "narration",
+      "text": "走到她课桌旁时，她正微微皱眉盯着那道附加题，完全没发现我停在了身侧。我伸出右手，轻轻按在她头顶那撮倔强翘起的银白色呆毛上，顺着发丝温柔地压了压。"
+    },
+    {
+      "id": "c1_a_03",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "呀——？！陆、陆明轩你干什么！在教室里突然摸别人的头！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "受惊炸毛的小声尖叫，声线微颤，慌乱又羞恼"
+    },
+    {
+      "id": "c1_a_04",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "别乱动，你头顶翘了一撮毛，像天线一样一晃一晃的。好了，这下压平了。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_a_05",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "你……你小声点！谁要你多管闲事，我本来就知道它翘着，只是懒得理它而已！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "满脸通红地结巴反驳，强装凶狠却毫无威慑力"
+    },
+    {
+      "id": "c1_a_06",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "再说我又不是小猫小狗，不准随随便便把手往我头上放！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "鼓起脸颊羞恼地抗议，语调清脆却藏不住耳根发烫的慌乱"
+    },
+    {
+      "id": "c1_a_07",
+      "type": "narration",
+      "text": "她双手飞快地护住头顶，白皙的耳尖肉眼可见地红透了。我忍住笑，把手里那本刚被她嫌弃成“鬼画符”的数学笔记翻到例题页，轻轻推到她手边。"
+    },
+    {
+      "id": "c1_a_08",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "对了，早自习那道附加题的第二问，辅助线做法我记在左下角了。借你参考一下，不用谢。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_a_09",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……？！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "短促而震惊的倒抽冷气，彻底愣住"
+    },
+    {
+      "id": "c1_a_10",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "等一下……你怎么知道我在卡第二问的辅助线？",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "瞳孔地震，声音压低却带着难以置信的急切追问"
+    },
+    {
+      "id": "c1_a_11",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我根本什么都没说！而且你刚才明明在教室后门接水，根本不可能看到我的草稿纸……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "语速加快，又惊又疑，隐约意识到不对劲的慌张语气"
+    },
+    {
+      "id": "c1_a_12",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "还有你刚才帮我压头发……难道你连我一直在意呆毛的事也……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "声音越说越小，带着极度害羞和怀疑的颤音"
+    },
+    {
+      "id": "c1_a_13",
+      "type": "jump",
+      "goto": "c1_merge_01"
+    },
+    {
+      "id": "c1_b_01",
+      "type": "narration",
+      "text": "难得抓住毒舌妹妹这么多把柄，不逗一下怎么行？我故意留在后门外，还特意又往走廊退了半步，稳稳卡在六米开外，假装悠闲地望着窗外清了清嗓子。"
+    },
+    {
+      "id": "c1_b_02",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "哎呀，昨晚流星雨真好看啊。不过听说有人嘴上说着十二点前就睡，其实躲在被窝里偷看少女漫画看到两点半呢——",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_b_03",
+      "type": "narration",
+      "text": "话音刚落，前排靠窗那道纤细的身影明显狠狠一抖，手里的自动铅笔“啪嗒”一声掉在了课桌上。"
+    },
+    {
+      "id": "c1_b_04",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "什、什么情况？！他怎么会知道我两点半在看漫画？！难道我家窗户没拉严被他用望远镜偷窥了？！不对，我明明拉了遮光帘啊！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "内心大崩溃，语速极快，惊恐万分的连环追问"
+    },
+    {
+      "id": "c1_b_05",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "唉，熬夜的后果就是连头顶的呆毛都压不平，早自习的附加题也没听懂，真是太惨了。",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_b_06",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "哇啊啊啊停下！快给我闭嘴啊陆明轩！！他连我没听懂附加题和呆毛的事都知道？！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "内心大型社死现场，抓狂尖叫，情绪彻底失控"
+    },
+    {
+      "id": "c1_b_07",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "周围同学都在往这边看了！不行不行，沈知意你要保持优等生的优雅微笑……才怪！我现在只想把他从三楼扔下去！",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "前半句勉强装镇定，后半句咬牙切齿地瞬间破防"
+    },
+    {
+      "id": "c1_b_08",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "等等，他该不会连我刚才想吃草莓大福、还有想他昨晚披外套的事也知道了吧？！绝对不能让他再说下去了！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "内心极度慌乱害羞，声音发急带一点快要冒烟的羞耻感"
+    },
+    {
+      "id": "c1_b_09",
+      "type": "narration",
+      "text": "隔着大半个教室，沈知意猛地合上课本站了起来，脸颊红得像熟透的苹果，眼神却冷得能结出冰碴子，迈着极快的步子朝后门直冲过来。随着她跨进五米线，脑海里的弹幕戛然而止。"
+    },
+    {
+      "id": "c1_b_10",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "陆、明、轩。",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "一字一顿，压低嗓音，充满危险气息的咬牙切齿"
+    },
+    {
+      "id": "c1_b_11",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "你刚才站在六米外，到底是怎么知道我昨晚熬夜看漫画、还有附加题没听懂的？",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "又气又羞地压低声音质问，语速偏快，强忍着没当场发飙"
+    },
+    {
+      "id": "c1_b_12",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "别给我装傻！那些事我连半个字都没对任何人提过！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "脸红耳赤地瞪着对方，尾音因为羞耻而微微发抖"
+    },
+    {
+      "id": "c1_b_13",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "你刚才简直就像……就像能直接听见我脑子里在想什么一样！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "脱口而出后的震惊与惊疑，声音压得很轻却充满紧迫感"
+    },
+    {
+      "id": "c1_merge_01",
+      "type": "narration",
+      "text": "沈知意死死盯着我的脸，眼底的震惊很快被又羞又急的警惕取代。不愧是跳级的优等生，直觉敏锐得吓人。"
+    },
+    {
+      "id": "c1_merge_02",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "刚才那些话绝对不可能是巧合。你是不是偷偷翻我东西了？不对，我的漫画在家里书柜最底层，笔记我也没动过……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "飞快地自我推理，语气慌乱又透着一丝不服输的认真"
+    },
+    {
+      "id": "c1_merge_03",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "喂喂，我哪有那么神通广大。真要解释的话，这里人太多了，说出来你可能也不信。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_merge_04",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "少跟我打马虎眼！你要是敢把刚才那些莫名其妙的事说出去半个字，我今天放学就把你游戏机存档全删了！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "气鼓鼓地发出威胁，典型的傲娇妹妹式凶巴巴语气"
+    },
+    {
+      "id": "c1_merge_05",
+      "type": "narration",
+      "text": "话音未落，她一把揪住我校服衬衫的袖口，力气大得完全不像个身高不到一米五的娇小少女。"
+    },
+    {
+      "id": "c1_merge_06",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "跟我出来！现在、立刻、马上！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "满脸通红却强硬命令，不容拒绝的急切语气"
+    },
+    {
+      "id": "c1_merge_07",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "哎哎，等一下，还有五分钟就要打上课铃了——",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_merge_08",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "第一节前十分钟是自习！班长是我，我批自己和你的假！快走！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "理直气壮地以权谋私，声音清脆急促，带着羞恼"
+    },
+    {
+      "id": "c1_merge_09",
+      "type": "narration",
+      "text": "顶着全班同学八卦又敬畏的目光，我被这位满脸通红的“高冷小才女”一路半拖半拽地拉出了教室，直奔教学楼顶层。"
+    },
+    {
+      "id": "c1_merge_10",
+      "type": "scene",
+      "bg": "bg_rooftop_day",
+      "bgm": "bgm_daily",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c1_merge_11",
+      "type": "narration",
+      "text": "“哐当”一声，天台的铁门被沈知意反手关上。七月清澈的蓝天铺展在头顶，一阵带着热意的夏风吹过铁丝网，扬起她柔顺的银白色长发，深蓝星月发夹在阳光下泛着微光。"
+    },
+    {
+      "id": "c1_merge_12",
+      "type": "narration",
+      "text": "确认天台空无一人后，她终于松开我的袖子，退后两步双手抱胸，努力摆出居高临下的审问架势——尽管她还得微微仰起头才能瞪到我。"
+    },
+    {
+      "id": "c1_merge_13",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "好了，现在这里没有别人。陆明轩，老实交代——你到底是怎么知道那些事的？",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "故作严肃的审问口吻，声音清亮，带着压抑不住的紧张"
+    },
+    {
+      "id": "c1_merge_14",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "如果我说……从今天早上开始，只要离你超过五米，我就能清清楚楚地听见你心里在想什么，你信吗？",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_merge_15",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……哈？你昨晚看流星雨把脑子看坏了吗？这种三流轻小说里才会出现的设定，你觉得我会信？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "冷笑一声毫不留情地吐槽，但语尾有一丝不易察觉的动摇"
+    },
+    {
+      "id": "c1_merge_16",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……行。既然你言之凿凿，那我们就用科学的方法当场验证一下。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "深吸一口气恢复冷静，用严谨小大人的口吻提出验证"
+    },
+    {
+      "id": "c1_merge_17",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我待会儿在心里默念一个三位数，你报出来。要是报不出来，你就乖乖承认你是在我家装了窃听器——然后我立刻报警抓你。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "微微扬起下巴，带着审讯犯人般的得意与笃定"
+    },
+    {
+      "id": "c1_merge_18",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "行啊。不过站这么近我什么都听不见，你得再往后退几步，至少退到五米以外。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_merge_19",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……五米？装神弄鬼。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "半信半疑地轻哼一声，语气冷淡却还是配合着后退"
+    },
+    {
+      "id": "c1_merge_20",
+      "type": "narration",
+      "text": "她抿了抿唇，踩着天台的水泥地一步步往铁丝网边退去。三米、四米、五米……就在脚跟轻触到铁丝网阴影线的那一刹那，那个毫无防备的声音再一次顺着夏风，直直撞进了我的脑海。"
+    },
+    {
+      "id": "c1_merge_21",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "好了，正好五米多！我现在就想一个数字……嗯，714！不对，714是他的生日，干嘛第一时间想到他生日啊！快换一个！换314！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "内心弹幕，语速飞快，说到生日时瞬间慌张改口"
+    },
+    {
+      "id": "c1_merge_22",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "可恶，万一他真的听得见怎么办？！那我刚才在教室里想吃草莓大福、还有觉得他披外套很帅的事……不会全都被广播出去了吧？！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "内心极度羞耻慌乱，带着快要哭出来的焦急与害羞"
+    },
+    {
+      "id": "c1_merge_23",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "想好了。来吧，大预言家，说说看我心里想的是什么数字？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "表面强装镇定、双手背在身后的清冷挑衅，和内心形成巨大反差"
+    },
+    {
+      "id": "c1_merge_24",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "你一开始想的是 714，后来嫌那是我的生日，临时换成了 314……对吧，知意？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c1_merge_25",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "——？！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "如遭雷击的短促惊呼，声音彻底卡壳"
+    },
+    {
+      "id": "c1_merge_26",
+      "type": "narration",
+      "text": "盛夏的阳光下，沈知意彻底僵在铁丝网前，白皙的脸颊以肉眼可见的速度轰然爆红。就这样，一场由夏夜流星雨引发的、关于“五米距离”的荒唐秘密，在天台的风声里正式拉开了帷幕。"
+    }
+  ]
+}

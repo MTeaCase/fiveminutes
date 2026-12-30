@@ -1,0 +1,843 @@
+{
+  "id": "ch05",
+  "title": "第五幕：夏夜烟花与零米距离",
+  "nodes": [
+    {
+      "id": "c5_route_te",
+      "type": "jump",
+      "condition": {
+        "flag_honest_talk": true,
+        "affection_gte": 5
+      },
+      "goto": "c5_te_start"
+    },
+    {
+      "id": "c5_route_ne",
+      "type": "jump",
+      "condition": {
+        "flag_honest_talk": true
+      },
+      "goto": "c5_ne_start"
+    },
+    {
+      "id": "c5_be_start",
+      "type": "scene",
+      "bg": "bg_riverside_night",
+      "bgm": "bgm_melancholy",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_be_002",
+      "type": "narration",
+      "text": "那句“你永远是我最重要的妹妹”说出口的瞬间，雨夜阳台对面的哭声和心声，像是被一只无形的手骤然掐断了电源。"
+    },
+    {
+      "id": "c5_be_003",
+      "type": "narration",
+      "text": "夏末最后一场烟花大会如期举行。细雨停了，河堤上弥漫着潮湿的草木气息，远处城市灯火倒映在深蓝色的河面上，微微晃动。"
+    },
+    {
+      "id": "c5_be_004",
+      "type": "narration",
+      "text": "沈知意安静地站在我身旁，银白色的长发被晚风轻轻吹起。她没有像往常那样吐槽人群太挤，也没有嫌弃我选的位置视线不好。"
+    },
+    {
+      "id": "c5_be_005",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "哥，今晚的风有点凉，你没忘记带外套吧？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1,
+      "voiceStyle": "礼貌克制，语调平稳轻柔，像对待普通长辈一样带着不易察觉的疏离"
+    },
+    {
+      "id": "c5_be_006",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "带了……你呢？刚才不是说手有点冷吗，要不要我去那边买两罐热可可？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1
+    },
+    {
+      "id": "c5_be_007",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不用麻烦了，站一会儿就会暖和的。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1,
+      "voiceStyle": "清冷客气，语气毫无波澜，不再有半点撒娇或嘴硬的起伏"
+    },
+    {
+      "id": "c5_be_008",
+      "type": "narration",
+      "text": "“不用麻烦了。”这句话从她嘴里说出来，陌生得让我心里发紧。以前的沈知意，明明会一边嫌弃自动贩卖机的饮料太甜，一边在心里疯狂点单。"
+    },
+    {
+      "id": "c5_be_009",
+      "type": "narration",
+      "text": "鬼使神差地，我借口去前面石阶看看视角，刻意朝河堤另一侧走开了几步。三米、四米、五米……直到拉开了整整六米的距离。"
+    },
+    {
+      "id": "c5_be_010",
+      "type": "narration",
+      "text": "我屏住呼吸，远远望着站在路灯下的纤细身影。耳边只有河水拍打堤岸的哗哗声，以及人群的喧闹。"
+    },
+    {
+      "id": "c5_be_011",
+      "type": "narration",
+      "text": "没有炸毛的吐槽，没有慌乱的圆周率，也没有雨夜里那种轻得像叹息的哽咽。脑海里一片空荡荡的静音。"
+    },
+    {
+      "id": "c5_be_012",
+      "type": "narration",
+      "text": "流星雨的魔法，大概从我亲手把她推回“妹妹”这个位置的那一刻起，就已经彻底失效了。"
+    },
+    {
+      "id": "c5_be_013",
+      "type": "narration",
+      "text": "砰——第一朵烟花在河面上空炸开，璀璨的金色火树照亮了她的侧脸。她微微仰起头，淡绯红色的眼眸里映着光，却静得像一潭深水。"
+    },
+    {
+      "id": "c5_be_014",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "知意……那个，关于昨晚在阳台的事，其实我——",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1.5
+    },
+    {
+      "id": "c5_be_015",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "昨晚是我太任性了，说了很多莫名其妙的胡话。谢谢你没有放在心上，哥。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1.5,
+      "voiceStyle": "微微低垂着眼帘，声音轻而平静，带着懂事得令人心疼的自我收敛"
+    },
+    {
+      "id": "c5_be_016",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "你看，烟花很好看呢。今年能一起看完最后一场，已经很足够了。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 1.5,
+      "voiceStyle": "轻柔微酸，尾音带着一丝极淡的告别意味，克制得没有半点哭腔"
+    },
+    {
+      "id": "c5_be_017",
+      "type": "narration",
+      "text": "话音落下的瞬间，漫天烟火化作细碎的星尘坠落。我张了张嘴，却发现所有没来得及说出口的挽留，都卡在了喉咙里。"
+    },
+    {
+      "id": "c5_be_018",
+      "type": "scene",
+      "bg": "bg_street_sunset",
+      "bgm": "bgm_melancholy",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_be_019",
+      "type": "narration",
+      "text": "几天后的黄昏，蝉鸣渐渐稀疏。夏末的橘红余晖斜斜洒在放学回家的老街上，把我们的影子拉得很长。"
+    },
+    {
+      "id": "c5_be_020",
+      "type": "narration",
+      "text": "路过那家熟悉的便利店时，橱窗上“夏日限定草莓大福”的海报已经被贴上了“本季售罄”的标签。"
+    },
+    {
+      "id": "c5_be_021",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "啊，草莓大福下架了。早知道前两天多买两个冻在冰箱里了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.8
+    },
+    {
+      "id": "c5_be_022",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "没关系的，那种季节限定的甜品，本来就只属于夏天嘛。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.8,
+      "voiceStyle": "淡然微笑般的语气，清澈却透着疏离，仿佛在说一件与自己无关的小事"
+    },
+    {
+      "id": "c5_be_023",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "对了，我父母那边已经办好转学和公寓手续了。下周开学前，我就会搬过去。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.8,
+      "voiceStyle": "平静利落，像汇报日常事务一样从容，没有半分犹豫"
+    },
+    {
+      "id": "c5_be_024",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "……这么快？",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.8
+    },
+    {
+      "id": "c5_be_025",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "嗯，一直麻烦你照顾也不好。以后没有我在隔壁吵你，你早上记得多定两个闹钟。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.8,
+      "voiceStyle": "语气温柔懂事，带着淡淡的寂寞与释然，听不出一点责怪"
+    },
+    {
+      "id": "c5_be_026",
+      "type": "narration",
+      "text": "她真的变成了一个礼貌、懂事、不再嘴硬也不再发脾气的“完美妹妹”。"
+    },
+    {
+      "id": "c5_be_027",
+      "type": "narration",
+      "text": "不会再把数学笔记啪地拍在我桌上，不会再气鼓鼓地喊我“笨蛋老哥”，也不会再让我听见她藏在心底的慌张与喜欢。"
+    },
+    {
+      "id": "c5_be_028",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "走吧，天快黑了。回家吧，哥。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "轻声呼唤，平静而遥远，像夏末最后一阵吹散云层的晚风"
+    },
+    {
+      "id": "c5_be_029",
+      "type": "narration",
+      "text": "我轻声应了一句“嗯”，和她并肩迈步走在余晖渐暗的街道上。"
+    },
+    {
+      "id": "c5_be_030",
+      "type": "narration",
+      "text": "我们之间明明只隔着半步的距离，近得能看见她发间那枚深蓝星月发夹反射的微光。"
+    },
+    {
+      "id": "c5_be_031",
+      "type": "narration",
+      "text": "可我却无比清晰地意识到，从那个雨夜开始，我们之间已经隔着一道永远也跨不过去的、寂静无声的五米。"
+    },
+    {
+      "id": "c5_be_end",
+      "type": "ending",
+      "endingId": "BE",
+      "title": "Bad Ending · 静音的夏天",
+      "subtitle": "有些话一旦没能跨过五米，就会永远沉进夏末的晚风里",
+      "summary": "你用“妹妹”的身份守住了原本的安全距离，也让流星雨的愿望悄然失效。沈知意从此变成了一个礼貌懂事、不再嘴硬撒娇的完美妹妹。你们并肩走在回家的路上，相隔不过半步，却再也听不见彼此的心声。"
+    },
+    {
+      "id": "c5_ne_start",
+      "type": "scene",
+      "bg": "bg_riverside_night",
+      "bgm": "bgm_finale",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_ne_002",
+      "type": "narration",
+      "text": "雨后的夏夜格外清澈。昨晚在阳台跨过那道五米界线、死死拉住她手腕之后，积压在我们之间好几天的闷热乌云，仿佛也跟着那场阵雨一起散去了。"
+    },
+    {
+      "id": "c5_ne_003",
+      "type": "narration",
+      "text": "河堤草坡上已经坐了不少来看烟花大会的人。晚风拂过水面，带着微凉的青草香，远处零星升起几发预热的小烟花。"
+    },
+    {
+      "id": "c5_ne_004",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "哼……先说好，昨晚我只是被雨淋糊涂了才哭的，你绝对不准拿那件事笑话我。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6,
+      "voiceStyle": "脸红别扭地小声警告，语速稍快，恢复了熟悉的傲娇嘴硬感"
+    },
+    {
+      "id": "c5_ne_005",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "好好好，绝不笑话你。不过话说回来，你之前一直躲着我，其实就是在纠结搬家的事吧？",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6
+    },
+    {
+      "id": "c5_ne_006",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……才不是纠结。是我以为你巴不得清静呢，谁让你平时老是故意退到五米外逗我，还老嫌我麻烦。",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6,
+      "voiceStyle": "鼓起脸颊气呼呼地小声控诉，带着一点委屈和撒娇的尾音"
+    },
+    {
+      "id": "c5_ne_007",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "那是我的错，以后绝对不拿那种事开玩笑了。所以……你最后跟叔叔阿姨怎么说的？",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6
+    },
+    {
+      "id": "c5_ne_008",
+      "type": "narration",
+      "text": "知意抱着膝盖，把下巴轻轻抵在手背上，侧过脸看了我一眼。夜风吹动她银白色的发丝，发间那枚星月发夹闪着细碎的光。"
+    },
+    {
+      "id": "c5_ne_009",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我今天早上给他们回了电话，说我在这里的成绩稳居年级第一，贸然转学反而影响学习节奏，坚决不走。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6,
+      "voiceStyle": "扬起下巴的小得意，清脆利落，透着优等生的理直气壮"
+    },
+    {
+      "id": "c5_ne_010",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "真的？！那叔叔阿姨同意了？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6
+    },
+    {
+      "id": "c5_ne_011",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "当然同意了，不过条件是每个月月底我得坐高铁过去陪他们住一个周末。怎么，陆明轩同学，你现在是不是松了一口气？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6,
+      "voiceStyle": "故意拖长语调调侃，嘴角噙着促狭的笑意"
+    },
+    {
+      "id": "c5_ne_012",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "松了好大一口气。要是你真搬走了，我上哪儿找人天天提醒我带数学笔记，又上哪儿找人帮我消耗便利店的草莓大福去。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6
+    },
+    {
+      "id": "c5_ne_013",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "笨蛋……明明就是你自己离不开人，还非要扯上草莓大福。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.6,
+      "voiceStyle": "轻轻哼了一声，耳根微红，语气里藏不住笑意与柔软"
+    },
+    {
+      "id": "c5_ne_014",
+      "type": "narration",
+      "text": "轰——！一连串硕大的烟花在夜空中次第绽放，金色与绯红的光雨铺满了整条河岸，人群中爆发出一阵欢呼。"
+    },
+    {
+      "id": "c5_ne_015",
+      "type": "narration",
+      "text": "知意忽然站起身，拍了拍裙摆，像是突然想起了什么似的，顺着草坡朝前走了七八步，然后回过头望向我。"
+    },
+    {
+      "id": "c5_ne_016",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "喂——陆明轩！现在距离肯定超过五米了吧？你还能听见我在想什么吗？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 6,
+      "voiceStyle": "隔着几米距离提高音量喊话，清脆灵动，带着一丝好奇与试探"
+    },
+    {
+      "id": "c5_ne_017",
+      "type": "narration",
+      "text": "我仔细凝神去听。除了烟花炸开的轰鸣、夏夜的晚风，以及她清脆的嗓音之外，脑海里安安静静的，再也没有出现那种奇妙的内心回响。"
+    },
+    {
+      "id": "c5_ne_018",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "听不见了！完全安静了！",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 6
+    },
+    {
+      "id": "c5_ne_019",
+      "type": "narration",
+      "text": "听到我的回答，她先是愣了半秒，随即在漫天烟花的映照下，露出了一个如释重负又无比灿烂的笑容。"
+    },
+    {
+      "id": "c5_ne_020",
+      "type": "narration",
+      "text": "她小跑着回到我身边，毫不客气地轻轻拽了拽我的衣袖。"
+    },
+    {
+      "id": "c5_ne_021",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "太好了，这下我的大脑终于恢复隐私权了！",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "欢快明朗，带着发自内心的轻松笑意，像卸下了沉重的包袱"
+    },
+    {
+      "id": "c5_ne_022",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不过先说好啊，以后不准再想着偷听我心声了。想知道我在想什么，就自己老老实实走过来问我。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "脸颊微红，语气认真又带点傲娇的小要求，尾音轻柔上扬"
+    },
+    {
+      "id": "c5_ne_023",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "那你以后也得保证，别再一个人躲在五米外憋着不说话。就算周末去爸妈那边，回来也得提前告诉我，我去车站接你。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5
+    },
+    {
+      "id": "c5_ne_024",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……嗯，拉钩可不许反悔。要是敢迟到，我就把你所有笔记都拿去垫桌脚。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "温柔清脆，笑着打趣，眼里满是藏不住的信赖与默契"
+    },
+    {
+      "id": "c5_ne_025",
+      "type": "narration",
+      "text": "我们都没有急着戳破那层微妙的窗户纸。或许是因为刚才的烟花太亮，又或许是因为我们都知道，从今往后还有很长很长的夏天可以慢慢走。"
+    },
+    {
+      "id": "c5_ne_026",
+      "type": "scene",
+      "bg": "bg_classroom_day",
+      "bgm": "bgm_sunset",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_ne_027",
+      "type": "narration",
+      "text": "次日清晨，七月的阳光再次透过教室窗帘洒在课桌上。我打着哈欠刚坐下，一本厚重的数学笔记又“啪”地一声落在了我手边。"
+    },
+    {
+      "id": "c5_ne_028",
+      "type": "narration",
+      "text": "不同的是，笔记本旁边，还多了一枚冰冰凉凉的便利店草莓大福。"
+    },
+    {
+      "id": "c5_ne_029",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "别误会，是便利店今天买二送一，我吃不完才分你一个的。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "嘴硬傲娇的小得意，语调轻快，已经完全不介意被拆穿"
+    },
+    {
+      "id": "c5_ne_030",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "那还真是巧了。不过就算现在听不见你的心声，我也大概猜得到你在想什么。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5
+    },
+    {
+      "id": "c5_ne_031",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "少自以为是了笨蛋！……快点吃吧，不然奶油都要化了。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0.5,
+      "voiceStyle": "先是羞恼地轻嗔一句，随后忍不住笑出声，明亮又温暖"
+    },
+    {
+      "id": "c5_ne_032",
+      "type": "narration",
+      "text": "五米之外的奇异广播悄然落幕。而坐在我对面笑着翻开课本的少女，此刻正触手可及。"
+    },
+    {
+      "id": "c5_ne_end",
+      "type": "ending",
+      "endingId": "NE",
+      "title": "Normal Ending · 五米之外的约定",
+      "subtitle": "魔法悄悄退场，而属于我们的夏天才刚刚延长",
+      "summary": "你们在夏夜河堤的烟花下解开了离开的误会，沈知意决定留下来继续与你同行。虽然尚未彻底挑破恋爱关系，但曾经的隔阂与不安已烟消云散，五米听心的现象也温柔解除——从今往后，想知道她的心意，只要走近去问就好。"
+    },
+    {
+      "id": "c5_te_start",
+      "type": "scene",
+      "bg": "bg_riverside_night",
+      "bgm": "bgm_finale",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_te_002",
+      "type": "narration",
+      "text": "阵雨停歇后的夏夜格外透亮，洗净的夜空中隐约可见几颗星子。河堤上微风轻拂，远处传来了烟花大会即将开场的广播声。"
+    },
+    {
+      "id": "c5_te_003",
+      "type": "narration",
+      "text": "从阳台拉住她的手腕一路走到河堤边，我始终没有松开过她的手。我们的距离，此刻是确确实实的零米。"
+    },
+    {
+      "id": "c5_te_004",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "那个……陆明轩，我们都已经走到河堤了，你、你还要牵到什么时候啊……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "满脸通红、声音细小发颤，强装镇定却藏不住羞怯与紧张"
+    },
+    {
+      "id": "c5_te_005",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "不行，一松开的话，万一你又躲到五米外偷偷说狠话怎么办？",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_006",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我才不会！……而且你握这么紧，我手心都要出汗了啦，笨蛋。",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "慌乱反驳，语速加快，带着一丝手足无措的娇嗔"
+    },
+    {
+      "id": "c5_te_007",
+      "type": "narration",
+      "text": "嘴上这么嫌弃着，她的手指却没有半点挣脱的意思，反而微微蜷起，轻轻勾住了我的指尖。"
+    },
+    {
+      "id": "c5_te_008",
+      "type": "narration",
+      "text": "在零米的距离里，脑海中一片安静。我听不见她的任何心声，只能听见河风的沙沙声，以及胸腔里震耳欲聋的心跳。"
+    },
+    {
+      "id": "c5_te_009",
+      "type": "narration",
+      "text": "深吸了一口气，我转过身正对着她，决定亲手拆掉那层我们彼此躲藏了太久的“假兄妹”安全壳。"
+    },
+    {
+      "id": "c5_te_010",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "知意，其实一直躲在“哥哥”这个身份后面不敢越界的人，不只是你，还有我。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_011",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……诶？",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "微微睁大眼睛的轻声惊愕，气息一滞"
+    },
+    {
+      "id": "c5_te_012",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "以前我总觉得，当你的“老哥”是最稳妥的。只要守着这个称呼，就可以理所当然地每天陪你上下学、给你买草莓大福，不用担心把关系搞砸。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_013",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "可听到你可能会搬走的时候，我才发现我根本受不了。我不想只当你的名义哥哥，也不想只在五米之外偷听你的真心。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_014",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "沈知意，我喜欢你。不是哥哥对妹妹的那种喜欢，是想一直牵着你的手、留在你身边的那种喜欢。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_015",
+      "type": "narration",
+      "text": "空气仿佛静止了一秒。她呆呆地仰头看着我，淡绯红色的眼眸一点点泛起水光，连纤细的肩膀都在微微发颤。"
+    },
+    {
+      "id": "c5_te_016",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……笨蛋。这种话，怎么能突然这么直接就说出来啊……",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "眼眶泛红、声音带着轻颤的哽咽，却满是压抑不住的喜悦与委屈释怀"
+    },
+    {
+      "id": "c5_te_017",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "流星雨那晚……我明明觉得自己这种别扭的家伙，这辈子都拉不下脸先告白，才偷偷许愿说，如果离远一点你能听见我心里话就好了……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "低声坦白，语速偏慢，夹杂着害羞的抽气与真挚的温柔"
+    },
+    {
+      "id": "c5_te_018",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "结果你每天帮我压平刘海、偷偷买草莓大福、在我害怕离开的时候直接冲过来拉住我……你知不知道我有多犯规地心动啊……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "羞怯又真挚地倾诉，尾音微微发抖，满是融化了防备的柔软"
+    },
+    {
+      "id": "c5_te_019",
+      "type": "narration",
+      "text": "就在这一刻，倒计时般的破空声划破夜幕——轰隆！最盛大的夏夜烟花在河堤上空轰然绽放！"
+    },
+    {
+      "id": "c5_te_020",
+      "type": "cg",
+      "cg": "cg_03_fireworks_te",
+      "text": "漫天金红与银蓝交织的烟火倾泻而下，将整个夜空映照得如同白昼。在绚烂流光之中，我紧紧握住她的手，而她红着眼眶，朝我绽放出了这个夏天最毫无防备、也最耀眼的笑容。"
+    },
+    {
+      "id": "c5_te_021",
+      "type": "narration",
+      "text": "没有五米之外的偷听，也没有任何遮遮掩掩的借口。她微微踮起脚尖，靠得离我更近了一点，在漫天烟花的声浪里，第一次当着我的面轻声开口。"
+    },
+    {
+      "id": "c5_te_022",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……我也喜欢你。才不是什么假妹妹的喜欢，是很久很久以前就开始的，笨蛋陆明轩。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "红着眼眶却笑得无比灿烂，声音轻柔清澈，饱含毫无保留的深情与幸福"
+    },
+    {
+      "id": "c5_te_023",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "嗯，我听见了。这一次，在零米的距离里听得一清二楚。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0
+    },
+    {
+      "id": "c5_te_024",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "至于父母那边，我今天已经把留下来念完高中的决定告诉他们了。反正有你在，我哪儿也不去。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "脸颊泛红却眼神坚定，带着小少女专属的甜蜜撒娇"
+    },
+    {
+      "id": "c5_te_025",
+      "type": "narration",
+      "text": "烟花在头顶一朵接一朵地盛开又化作星雨。我们十指相扣，并肩看着倒映在河面上的璀璨火光，谁也没有再提“哥哥”或“妹妹”。"
+    },
+    {
+      "id": "c5_te_026",
+      "type": "scene",
+      "bg": "bg_rooftop_sunset",
+      "bgm": "bgm_sunset",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c5_te_027",
+      "type": "narration",
+      "text": "次日放学后的黄昏，橘红色的晚霞铺满了学校天台。我们回到了最初做“五米实验”的地方。"
+    },
+    {
+      "id": "c5_te_028",
+      "type": "narration",
+      "text": "沈知意手里拿着刚拆封的限定草莓大福，笑眯眯地一路退到铁丝网边缘，站定在刚好六米开外的位置。"
+    },
+    {
+      "id": "c5_te_029",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "实验最终回！现在我已经超过五米啦，陆明轩同学，你能听见我心里在想什么吗？",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 6,
+      "voiceStyle": "俏皮活泼，模仿着当初科学实验的口吻，语气明快甜蜜"
+    },
+    {
+      "id": "c5_te_030",
+      "type": "narration",
+      "text": "我笑着竖起耳朵。晚风吹过铁丝网发出轻响，远处操场传来社团活动的哨声，而脑海里彻底恢复了往日的宁静。"
+    },
+    {
+      "id": "c5_te_031",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "完全听不见了。看来流星雨的愿望，已经圆满完成任务下班了。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 6
+    },
+    {
+      "id": "c5_te_032",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "太好了！我就知道，已经不需要那种让人社死的超能力了。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 6,
+      "voiceStyle": "明媚灿烂的笑声，清脆悦耳，满是轻盈的幸福感"
+    },
+    {
+      "id": "c5_te_033",
+      "type": "narration",
+      "text": "银白色长发在夕阳里划出一道轻快的弧线，她小跑着跨过那道曾经让我们兜了无数圈子的五米线，径直扑进我面前的零米距离里。"
+    },
+    {
+      "id": "c5_te_034",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不过既然听不见了，以后你可得离我近一点，亲自听我把所有喜欢和吐槽都说给你听哦。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "贴近耳边般的温柔轻语，微带害羞与小得意，甜度满满"
+    },
+    {
+      "id": "c5_te_035",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "喏，张嘴——这颗草莓大福分你一半，算是正式交往第一天的特别奖励！",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "distanceMeters": 0,
+      "voiceStyle": "俏皮甜蜜，笑意盈盈，声音清亮而充满生机"
+    },
+    {
+      "id": "c5_te_036",
+      "type": "narration",
+      "text": "夕阳的暖光洒在我们紧握的双手上。不再需要五米之外的奇迹，因为此刻，她的声音与心跳，就在零米之内清晰可闻。"
+    },
+    {
+      "id": "c5_te_end",
+      "type": "ending",
+      "endingId": "TE",
+      "title": "True Ending · 零米距离",
+      "subtitle": "不再需要五米之外的奇迹，因为此刻你的声音就在耳边",
+      "summary": "在雨过天晴的夏夜河堤烟花下，你紧握着沈知意的手拆掉了“假兄妹”的安全壳，正面说出了自己的心意。漫天烟花盛开时，她红着眼眶绽放出最耀眼的笑容，第一次在零米距离里亲口回应了你的喜欢。次日黄昏，五米听心的现象温柔落幕——因为你们再也不需要隔着五米去听见彼此了。"
+    }
+  ]
+}

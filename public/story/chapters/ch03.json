@@ -1,0 +1,916 @@
+{
+  "id": "ch03",
+  "title": "第三幕：夏末傍晚的“假兄妹”边界",
+  "nextChapter": "ch04",
+  "nodes": [
+    {
+      "id": "c3_001",
+      "type": "scene",
+      "bg": "bg_street_sunset",
+      "bgm": "bgm_daily",
+      "clearSprite": true,
+      "clearCg": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c3_002",
+      "type": "narration",
+      "text": "自打天台签下《临时保密协议》后，我和沈知意多了一项固定行程——放学后以“排查听心异常”为名，一起慢悠悠逛回老街。八月下旬的夕阳斜斜洒在青石板路上，空气里混着冰汽水和炒板栗的甜香。"
+    },
+    {
+      "id": "c3_003",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "陆明轩，你走慢一点。刚才拐角那里我们之间的距离差点超过三米了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "清脆克制，一本正经地提醒，带着监督实验数据的认真感"
+    },
+    {
+      "id": "c3_004",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "三米离五米还远着呢，沈大研究员。你这警惕性未免也太高了吧？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_005",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "这叫预留安全冗余。万一你突然加速往前窜，或者我系个鞋带落后两步，谁知道你会不会趁机占便宜偷听。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "理直气壮的小得意，语调轻快，带着傲娇的防备与轻哼"
+    },
+    {
+      "id": "c3_006",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "而且我昨晚翻了三本气象和心理学资料，都没找到流星雨引发听觉异常的记录。在查明原因之前，你必须严格配合我的步行间距。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "小大人般认真科普，语速平稳，努力维持学术严谨的姿态"
+    },
+    {
+      "id": "c3_007",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "行行行，那我把步频调成跟一米四八同步，这总满意了吧？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_008",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……你刚才是不是故意提身高了？陆明轩，你今天是不是不想喝冰镇乌龙茶了？",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "短暂一顿后微微炸毛，语气冷飕飕地威胁，尾音带点气鼓鼓的娇嗔"
+    },
+    {
+      "id": "c3_009",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "再乱拿身高开玩笑，明天早自习我就把你昨晚数学卷子上的低级错误贴在黑板报旁边。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "微扬嘴角的小恶魔式威胁，语气轻挑又带着青梅竹马的熟稔"
+    },
+    {
+      "id": "c3_010",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "错了我错了！前面就是便利店，我请你吃今日份草莓大福赔罪。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_011",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "哼，这还差不多。不过说好了，不是我馋，是补充糖分有助于分析异常现象的成因。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "轻哼一声勉强接受，嘴硬找借口，语尾藏着一点掩不住的小期待"
+    },
+    {
+      "id": "c3_012",
+      "type": "narration",
+      "text": "就在我们快走到便利店门口的斑马线旁时，身后突然传来一声清脆的呼喊。班上的学习委员林晓雨抱着几本练习册小跑着停在我面前。"
+    },
+    {
+      "id": "c3_013",
+      "type": "dialogue",
+      "speaker": "同班女生",
+      "text": "陆明轩！好巧啊！我想问一下老街后面那家新开的物理补习班怎么走，顺便借你上周整理的力学错题本拍几张照，可以吗？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_014",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "当然可以，错题本正好在我书包里。补习班从前面报刊亭左拐进去就是，我拿本子给你看看。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_015",
+      "type": "narration",
+      "text": "我刚拉开书包拉链，身旁的气压便微妙地变了一瞬。沈知意已经丝滑切回了全校公认的“礼貌端庄小才女”模式，冲林晓雨露出了无可挑剔的浅笑。"
+    },
+    {
+      "id": "c3_016",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "林同学你好。哥哥在班里果然很受欢迎呢，你们慢慢聊学习吧。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "温柔礼貌、端庄大方的优等生腔调，字正腔圆，听不出丝毫破绽"
+    },
+    {
+      "id": "c3_017",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我先去前面便利店的冷柜那边看看饮料，就不打扰你们啦。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "语调轻柔体贴，尾音微微上扬，一副懂事好妹妹的乖巧模样"
+    },
+    {
+      "id": "c3_018",
+      "type": "dialogue",
+      "speaker": "同班女生",
+      "text": "哇，知意妹妹真的好懂事呀！谢谢你啦，我就拍两页马上就好！",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_019",
+      "type": "narration",
+      "text": "沈知意微笑着颔首，踩着极其优雅的步子朝便利店门口走去——似乎光顾着摆出“大方得体”的架势，完全忘了自己刚才强调的三米安全线。当她停在遮阳棚下时，距离恰好稳稳跨过了五米。"
+    },
+    {
+      "id": "c3_020",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "受欢迎个鬼啊！借个错题本而已为什么要站那么近？！还笑得那么灿烂，陆明轩你平时对我怎么没见你笑得跟朵太阳花似的？！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.6,
+      "voiceStyle": "内心瞬间炸锅，语速极快，酸溜溜又气鼓鼓的疯狂吐槽"
+    },
+    {
+      "id": "c3_021",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "而且那本力学错题本里明明有一半红色批注都是我熬夜帮他改的！她拍的到底是谁的笔记啊可恶！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "内心醋意翻涌，咬牙切齿，带着一种“我的东西被人沾光了”的委屈"
+    },
+    {
+      "id": "c3_022",
+      "type": "narration",
+      "text": "我翻笔记本的手猛地一抖。抬头望去，六米外的沈知意正单手托腮，一脸淡然地盯着橱窗海报，高冷得像一尊精致的瓷娃娃。"
+    },
+    {
+      "id": "c3_023",
+      "type": "dialogue",
+      "speaker": "同班女生",
+      "text": "咦，陆明轩，这几道大题旁边的红笔解析写得好清楚呀，字也好好看！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_024",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "哈哈，那是知意帮我批注的，她物理比我强多了。",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_025",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……算、算你还有点良心，知道提我一句。哼，本来就是我讲了三遍他才听懂的。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.0,
+      "voiceStyle": "被夸后瞬间顺毛，内心暗爽又故作矜持，带一点小得意"
+    },
+    {
+      "id": "c3_026",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "不对！为什么还要聊补习班路线啊？地图软件又不是摆设！还拿手指着前面比划，有必要靠那么近指路吗？！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.2,
+      "voiceStyle": "醋意再度暴涨，语调急促拔高，酸得像一口咬下整颗青柠檬"
+    },
+    {
+      "id": "c3_027",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "一、二、三……已经过去四十五秒了！拍两页笔记需要这么久吗？而且谁是“知意妹妹”啊，叫得那么自然……笨蛋老哥居然也不反驳！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "内心焦躁数秒，越来越酸，语气又急又委屈，像一颗快爆炸的柠檬"
+    },
+    {
+      "id": "c3_028",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "可恶，我才不是吃醋，我只是嫌他耽误我去买草莓大福！再聊下去冰柜里最后两个都要被抢光了啦！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.4,
+      "voiceStyle": "内心拼命嘴硬找借口，气呼呼地自我说服，语速飞快"
+    },
+    {
+      "id": "c3_029",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "呜，我怎么这么没出息，干嘛一直偷偷用玻璃反光瞄他们……不对！等等！我站在这里离他有几米了？！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.5,
+      "voiceStyle": "先是懊恼自责，突然猛地惊醒倒吸一口凉气，瞳孔地震般的惊恐"
+    },
+    {
+      "id": "c3_030",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "完了完了完了！绝对超过五米了！陆明轩那个表情……他刚才是不是一直在憋笑？！救命啊我想钻进冰柜里！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.5,
+      "voiceStyle": "彻底社死崩溃，语速连珠炮般炸开，又羞又慌几乎语无伦次"
+    },
+    {
+      "id": "c3_031",
+      "type": "dialogue",
+      "speaker": "同班女生",
+      "text": "拍好啦！谢谢你陆明轩，明天学校见！知意也再见呀！",
+      "sprite": "zhiyi_panic",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_032",
+      "type": "narration",
+      "text": "林晓雨挥挥手小跑着拐进了巷口。我强忍着笑意收好错题本，大步朝便利店门口走去。跨进五米之内的瞬间，脑海里那片酸溜溜的柠檬海戛然而止。"
+    },
+    {
+      "id": "c3_033",
+      "type": "scene",
+      "bg": "bg_street_sunset",
+      "bgm": "bgm_sunset",
+      "transition": "none"
+    },
+    {
+      "id": "c3_034",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "久等了，知意。怎么感觉便利店门口今天飘着一股很浓的……柠檬味？",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_035",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……你、你闭嘴！那一定是冰柜里的柠檬汽水漏气了！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "满脸通红、结结巴巴地强行辩解，声音又急又羞，眼神到处乱飘"
+    },
+    {
+      "id": "c3_036",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "还有，协议第三条明明写着“不准故意偷听”！你刚才为什么不早点走过来，偏偏站在原地听完！",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "羞恼交加，鼓起脸颊指责，其实底气不足带着点撒娇式的恼火"
+    },
+    {
+      "id": "c3_037",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "冤枉啊，明明是你自己一口一个“哥哥真受欢迎”走出去六米远的。我连把本子放回书包的时间都不够。",
+      "sprite": "zhiyi_angry",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_038",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……我那叫礼貌回避！谁知道你跟她聊个路线都能聊满四十五秒！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "脱口而出后才反应过来自己又说漏嘴，尾音急促发虚，羞得耳根通红"
+    },
+    {
+      "id": "c3_039",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "呜……陆明轩你不许笑！我要把今天的草莓大福加码成两个，不，再加一瓶冰桃子水封你的口！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "彻底说不过对方，红着脸跺脚耍赖，语气软绵绵又气呼呼"
+    },
+    {
+      "id": "c3_040",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "好好好，全听沈大小姐的。我去结账，你乖乖站我身边两米内别乱跑啊。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_041",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……才不用你提醒。快去买，冰柜里最后两个要被别人拿走了。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "别过头小声嘟囔，嘴角却忍不住微微弯起，语气柔和下来"
+    },
+    {
+      "id": "c3_042",
+      "type": "scene",
+      "bg": "bg_riverside_night",
+      "bgm": "bgm_sunset",
+      "clearSprite": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c3_043",
+      "type": "narration",
+      "text": "从便利店出来时，天色已沉成深邃的靛蓝。我们绕了点远路沿河堤往家走。沈知意小口咬着冰凉软糯的草莓大福，一路上都老老实实贴在我手肘半步远的地方，再没敢拉开距离。"
+    },
+    {
+      "id": "c3_044",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "喂，陆明轩。再过一周，暑假尾声的烟花大会就要开始了吧？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "被晚风柔化的清脆嗓音，语调轻缓，带着一点不经意般的试探"
+    },
+    {
+      "id": "c3_045",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "嗯，就在前面那段河堤放。今年也照旧一起来看？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_046",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……看心情吧。要是你到时候又像去年那样把章鱼烧的酱汁滴到我袖子上，我就把你推河里去。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "故作傲娇的轻哼，带着几分怀念和藏在嘴硬里的笑意"
+    },
+    {
+      "id": "c3_047",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "去年明明是你自己踮脚抢最上面那颗章鱼烧才撞到我的好不好。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_048",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "少翻旧账。……不过，今年的夏天好像过得特别快啊。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "前半句轻轻嗔怪，后半句忽然安静下来，声音很轻，带着淡淡的怅然"
+    },
+    {
+      "id": "c3_049",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "总觉得上一秒还在抱怨教室空调太冷，转眼连晚风都开始带点秋意了。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "望着水面轻声自语，语速缓慢，透出一丝难以言说的感伤"
+    },
+    {
+      "id": "c3_050",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "怎么突然感慨起这个了？是不是草莓大福太凉，吃出哲理来了？",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_051",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……没什么。笨蛋根本听不懂女生的感慨。快回家吧，天黑了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "迅速收敛起低落的情绪，轻哼一声掩饰过去，恢复平静克制"
+    },
+    {
+      "id": "c3_052",
+      "type": "narration",
+      "text": "那时候我还没意识到，她刚才欲言又止的那半句话，其实早就悬在夏末的晚风里了。"
+    },
+    {
+      "id": "c3_053",
+      "type": "scene",
+      "bg": "bg_balcony_night",
+      "bgm": "bgm_sunset",
+      "clearSprite": true,
+      "transition": "fade"
+    },
+    {
+      "id": "c3_054",
+      "type": "narration",
+      "text": "晚上九点多，洗完澡的我端着两罐冰汽水推开阳台门。两家相邻的阳台只隔着一道矮墙，从小到大都是我们的夜聊据点。此时沈知意正站在隔壁阳台的玻璃门边接电话，距离我大概四米多，刚好卡在五米线的边缘。"
+    },
+    {
+      "id": "c3_055",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "嗯……妈，我知道了。邻市那所重点中学的转学手续，你们已经开始问了吗？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "对着电话那头的平静克制，语速比平时慢了一拍，隐约透着一丝紧绷"
+    },
+    {
+      "id": "c3_056",
+      "type": "narration",
+      "text": "我递汽水的手猛地顿在半空。暖黄的室内灯光从她身后漫出来，把她娇小的身影拉得格外单薄。"
+    },
+    {
+      "id": "c3_057",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……或者先搬去公司附近的新公寓住？嗯，我知道你们是怕我一个人留在老房子里太麻烦陆阿姨他们……",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "声音压得很低，懂事得让人心疼，尾音里带着极轻微的颤抖"
+    },
+    {
+      "id": "c3_058",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "没关系，下学期开学前还有几天，你们先忙工作吧。等我考虑好……再给你们回电话。晚安。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "强装镇定地结束通话，语调轻软却透着掩饰不住的孤单"
+    },
+    {
+      "id": "c3_059",
+      "type": "narration",
+      "text": "手机屏幕暗了下去。阳台一时间静得只剩下夜风吹动窗帘的沙沙声。沈知意垂着头站了几秒，才慢慢走到靠近我这边的栏杆旁，抬头望着无云的夜空。"
+    },
+    {
+      "id": "c3_060",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "……知意。叔叔阿姨刚才说，下学期要把你接走？",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_061",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "听到了啊。反正这阳台本来就这么点大，也没什么好瞒你的。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "故作轻松的淡淡回应，眼神却避开对方，落在漆黑的夜空里"
+    },
+    {
+      "id": "c3_062",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "他们调去邻市的分部稳定下来了，想让我下学期转去那边的重点中学。就算不转学，也打算在市区给我租套新公寓，说总不好一直寄人篱下麻烦你们家。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "尽量用平铺直叙的理智口吻陈述事实，但语调比平时更轻、更冷清"
+    },
+    {
+      "id": "c3_063",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "什么叫麻烦啊，从小到大你都在我家蹭饭，我妈巴不得多养个闺女呢。再说了，这事还没定死吧？",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_064",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "说是让我自己想想……不过，也是迟早的事吧。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "轻轻叹了一口气，声音像飘在夜风里一样轻，藏着淡淡的无奈"
+    },
+    {
+      "id": "c3_065",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "我们本来就只是住对门的邻居，又不是真正的亲兄妹……总不可能一辈子都隔着这道阳台蹭你家的晚饭呀。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "自嘲般轻声细语，每个字都像在小心翼翼地划清界限，藏着隐忍的酸涩"
+    },
+    {
+      "id": "c3_066",
+      "type": "narration",
+      "text": "她罕见地沉默下来。此时我们相距不过三米多，我听不见她心里究竟在翻涌着什么，只能看见她指尖无意识地摩挲着手机边缘。过了好一会儿，她才像是鼓起了一点极小的勇气，轻声开口。"
+    },
+    {
+      "id": "c3_067",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "陆明轩，我问你一件事哦。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "极轻极柔的试探口吻，收起了所有傲娇的刺，小心翼翼"
+    },
+    {
+      "id": "c3_068",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "嗯，你说。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_069",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "如果有一天我不在隔壁住了……你会觉得清静很多吧？",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "装作漫不经心地发问，尾音却微微发虚，藏着极深的在意与不安"
+    },
+    {
+      "id": "c3_070",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "再也没有人一大早敲你房门催你起床，也没有人挑刺你数学笔记写得乱七八糟……",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "勉强扯出一抹轻笑，故作洒脱地自嘲，实则眼神里满是等待回应的脆弱"
+    },
+    {
+      "id": "c3_071",
+      "type": "narration",
+      "text": "夜风拂过阳台，带来一丝夏末的微凉。她侧过脸看着我，嘴角弯着很浅的弧度，像是只要我流露出一丝“确实轻松了”的念头，她就能立刻体面地退回安全线以外。"
+    },
+    {
+      "id": "c3_choice_1",
+      "type": "choice",
+      "prompt": "面对她小心翼翼的试探，我看着她的眼睛回答——",
+      "options": [
+        {
+          "text": "“怎么可能清静，没有你在旁边念叨，我连早起都做不到。”",
+          "effects": { "affection": 2 },
+          "goto": "c3_a_01"
+        },
+        {
+          "text": "“那我终于不用每天给你买草莓大福了，解放咯！”",
+          "effects": { "tease": 2 },
+          "goto": "c3_b_01"
+        }
+      ]
+    },
+    {
+      "id": "c3_a_01",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "怎么可能清静。没有你在旁边念叨，我连早起都做不到，数学笔记也肯定又要沦落成鬼画符了。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_a_02",
+      "type": "narration",
+      "text": "我说得很认真，甚至连自己都没察觉，脱口而出时胸口竟然有些发紧。沈知意微微睁大眼睛，淡绯红色的瞳孔在夜灯下轻轻颤了一下。"
+    },
+    {
+      "id": "c3_a_03",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……笨蛋。你都已经高中了，怎么连自己设闹钟都还要靠我啊。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "先是微微一怔，随即低声嗔怪，声音软得几乎听不出责备，隐约带着一丝鼻音"
+    },
+    {
+      "id": "c3_a_04",
+      "type": "narration",
+      "text": "她飞快地别过脸，抬手假装把碎发别到耳后，指尖却悄悄压了压微热的眼角。"
+    },
+    {
+      "id": "c3_a_05",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "反正习惯了啊。早上推开窗就能看见你在隔壁阳台上瞪我，要是突然空了，我会很不适应的。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_a_06",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……谁每天早上瞪你了，我那是在确认你有没有睡过头！",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "害羞地小声反驳，语调轻快了些许，却藏着满满的温柔与动摇"
+    },
+    {
+      "id": "c3_a_07",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "真是的……净说些让人没法接的话。我、我去倒杯水，站得有点冷了。",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "被直球戳中心事后的慌乱掩饰，语速略快，带着藏不住的暖意"
+    },
+    {
+      "id": "c3_a_08",
+      "type": "narration",
+      "text": "她抱着手臂往阳台深处的推拉门退了两步。就是这短短两步，恰好让两人的距离越过了五米。"
+    },
+    {
+      "id": "c3_a_09",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……干嘛突然说这种犯规的话啊。本来还在想，要是搬走的话就能少给你添麻烦了……",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.3,
+      "voiceStyle": "内心轻柔的低语，像贴在耳边的叹息，满是藏不住的酸涩与不舍"
+    },
+    {
+      "id": "c3_a_10",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "笨蛋……你这样说，我怎么舍得走啊。可是，只靠“妹妹”的身份留在你身边，真的可以一直这样下去吗……",
+      "sprite": "zhiyi_blush",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.5,
+      "voiceStyle": "心声极轻极慢，带着微微湿润的委屈与迷茫，像在独自确认一份不敢说破的感情"
+    },
+    {
+      "id": "c3_a_11",
+      "type": "narration",
+      "text": "那句轻得像羽毛一样的心声落进我耳里，让我握着汽水罐的手指猛地收紧。原来她一直怕的，从来不只是搬家而已。"
+    },
+    {
+      "id": "c3_a_end",
+      "type": "jump",
+      "goto": "c3_072"
+    },
+    {
+      "id": "c3_b_01",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "那我终于不用每天放学绕路给你买草莓大福了，钱包彻底解放咯！",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_b_02",
+      "type": "narration",
+      "text": "我本想照旧用玩笑冲淡沉重的气氛，可话一出口，就看见沈知意嘴角那抹浅浅的笑意，在夜灯下极其细微地僵住了一瞬。"
+    },
+    {
+      "id": "c3_b_03",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……哼，小气鬼。我又不是没给你转过饭钱，哪次不是你自己非要抢着付的。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "迅速拾起平时的傲娇面具回怼，语调却比平时生硬了一分，少了平日的鲜活"
+    },
+    {
+      "id": "c3_b_04",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "哈哈，开玩笑的啦。就算你真搬去市区，周末我也照样能给你送过去嘛。",
+      "sprite": "zhiyi_smug",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_b_05",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "谁稀罕你大老远跑一趟啊。市区的甜品店比老街便利店高级多了，我才不馋那种十块钱的大福呢。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "嘴硬回击，语气故作冷淡傲慢，尾音却压得极低"
+    },
+    {
+      "id": "c3_b_06",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "行了，外面风凉，我也懒得跟你拌嘴了。",
+      "sprite": "zhiyi_neutral",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "淡淡收尾，刻意摆出冷漠疏离的姿态，掩饰眼底的失落"
+    },
+    {
+      "id": "c3_b_07",
+      "type": "narration",
+      "text": "她直起身子往阳台深处的推拉门退了两步，顺手拉开玻璃门。就是这短短两步，刚好跨过了五米。"
+    },
+    {
+      "id": "c3_b_08",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……什么嘛。果然对他来说，我平时就是个爱吃甜食、又爱添麻烦的小尾巴吧。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.4,
+      "voiceStyle": "内心低落失落，声音很轻很慢，像泄了气的叹息，藏着深深的委屈"
+    },
+    {
+      "id": "c3_b_09",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "明明只是想听他说一句“舍不得”而已……算了，沈知意，你本来就只是隔壁的假妹妹，干嘛总是期待这么多啊。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.7,
+      "voiceStyle": "心声轻得发颤，带着强忍酸楚的自我劝说与孤单"
+    },
+    {
+      "id": "c3_b_10",
+      "type": "narration",
+      "text": "听见那两句毫无防备的心声，我心里猛地一沉。冰凉的汽水罐在掌心凝出一层水珠，我刚想张口解释，却见她已经握住了门把手。"
+    },
+    {
+      "id": "c3_b_end",
+      "type": "jump",
+      "goto": "c3_072"
+    },
+    {
+      "id": "c3_072",
+      "type": "scene",
+      "bg": "bg_balcony_night",
+      "bgm": "bgm_melancholy",
+      "transition": "none"
+    },
+    {
+      "id": "c3_073",
+      "type": "narration",
+      "text": "沈知意站在自家阳台的暖黄灯光与夜色的交界处，回头朝我轻轻颔首，露出了一个礼貌得近乎陌生的微笑。"
+    },
+    {
+      "id": "c3_074",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "时候不早了，你头发还没干透，别在阳台上吹风了。晚安，哥哥。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal",
+      "voiceStyle": "礼貌克制、轻柔乖巧，却带着刻意拉开的疏离感，尤其那声“哥哥”显得异常客气"
+    },
+    {
+      "id": "c3_075",
+      "type": "dialogue",
+      "speaker": "我",
+      "text": "……嗯，晚安，知意。你也早点休息。",
+      "sprite": "zhiyi_smile",
+      "position": "center",
+      "mode": "normal"
+    },
+    {
+      "id": "c3_076",
+      "type": "narration",
+      "text": "她轻轻拉上推拉门，室内的窗帘随之缓缓合拢。就在窗帘完全拉严、房间灯光隔着纱帘透出来的那一秒，距离五米之外，最后几声极轻极淡的叹息，还是穿过夏夜的风飘进了我的脑海。"
+    },
+    {
+      "id": "c3_077",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……不能再这样任性下去了。至少在离开之前，要学会当一个不给他添麻烦的、乖巧的妹妹才行。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 5.8,
+      "voiceStyle": "极轻极缓的内心独白，带着强忍泪意的决绝与落寞，宛如夜风中的轻叹"
+    },
+    {
+      "id": "c3_078",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "只要以后一直保持在五米以内，规规矩矩地说完该说的话……他就再也不会听见我这些丢人的心思了吧。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.0,
+      "voiceStyle": "声音轻得几乎要碎掉，平静表象下满是自我封闭的孤单与逞强"
+    },
+    {
+      "id": "c3_079",
+      "type": "dialogue",
+      "speaker": "沈知意",
+      "text": "……晚安，陆明轩。",
+      "sprite": "zhiyi_sad",
+      "position": "center",
+      "mode": "thought",
+      "distanceMeters": 6.2,
+      "voiceStyle": "极轻的一声低喃，褪去了所有防备，像是告别又像是不舍的轻叹"
+    },
+    {
+      "id": "c3_080",
+      "type": "narration",
+      "text": "隔壁阳台的灯“啪”地一声熄灭了，彻底沉入夜色。我独自站在栏杆前，听着脑海里重新归于寂静的夜风，心里却第一次觉得，这短短五米的距离，竟让人如此不安。",
+      "sprite": null
+    },
+    {
+      "id": "c3_081",
+      "type": "narration",
+      "text": "而从第二天清晨开始，我很快就会明白——她昨晚关上窗帘时做的那个决定，并不是说说而已。"
+    }
+  ]
+}

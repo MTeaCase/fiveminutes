@@ -1,0 +1,11 @@
+{
+  "title": "五米之外听见你",
+  "subtitle": "Hearing You Beyond Five Meters",
+  "chapters": ["ch01", "ch02", "ch03", "ch04", "ch05"],
+  "initialState": {
+    "affection": 0,
+    "tease": 0,
+    "flag_wish_clue": false,
+    "flag_honest_talk": false
+  }
+}

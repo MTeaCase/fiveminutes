@@ -1,0 +1,23 @@
+{
+  "name": "hearing-you-beyond-five-meters",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "process:sprites": "tsx tools/process-sprites.ts",
+    "gen:voice": "tsx tools/generate-voice.ts",
+    "check:assets": "tsx tools/check-assets.ts"
+  },
+  "dependencies": { "sharp": "^0.34.5" },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
